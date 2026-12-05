@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "stageCombinations": 3125,
+  "distinctLevels": 77,
+  "examples": [
+    {
+      "stages": [
+        4,
+        4,
+        4,
+        3,
+        0
+      ],
+      "total": 335,
+      "level": 84,
+      "rank": "SS"
+    },
+    {
+      "stages": [
+        4,
+        3,
+        4,
+        4,
+        0
+      ],
+      "total": 340,
+      "level": 85,
+      "rank": "SS"
+    },
+    {
+      "stages": [
+        4,
+        4,
+        4,
+        3,
+        1
+      ],
+      "total": 345,
+      "level": 86,
+      "rank": "SS"
+    }
+  ],
+  "limits": "Numerical and prompt-path tests only. No cross-provider AI interpretation calibration."
+}

@@ -1,0 +1,259 @@
+{
+  "status": "PASS",
+  "cases": [
+    {
+      "id": 1,
+      "description": "多数公開、複雑な制作と成果はあるが検証改善も手順再適用もない",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          false,
+          false
+        ],
+        "ss": [
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "expected": "SS/SSS未成立・下位条件を別途確認",
+      "actual": "SS/SSS未成立・下位条件を別途確認"
+    },
+    {
+      "id": 2,
+      "description": "少数の独立した作品で高度な制作、基準照合、改善、手法再適用と見直しが具体的に確認済み",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "ss": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "expected": "SSS",
+      "actual": "SSS"
+    },
+    {
+      "id": 3,
+      "description": "サイト初公開、完成と公開のみ。利用効果・検証改善・運用定着は未確認",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          null,
+          null
+        ],
+        "ss": [
+          true,
+          true,
+          false,
+          null
+        ]
+      },
+      "expected": "SS/SSS未成立・下位条件を別途確認",
+      "outcome": {
+        "ai": true,
+        "applied": true,
+        "effects": 0,
+        "limits": false
+      },
+      "expectedD": 2,
+      "actual": "SS/SSS未成立・下位条件を別途確認",
+      "actualD": 2
+    },
+    {
+      "id": 4,
+      "description": "非公開実務で高度な方法を独立した複数案件へ適用、各効果・限界・改善と再利用定着を確認",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "ss": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "expected": "SSS",
+      "outcome": {
+        "ai": true,
+        "applied": true,
+        "effects": 2,
+        "limits": true
+      },
+      "expectedD": 4,
+      "actual": "SSS",
+      "actualD": 4
+    },
+    {
+      "id": 5,
+      "description": "四要素を具体的に説明する本人報告、直接観察限定",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "ss": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "source": "self_report"
+      },
+      "expected": "SSS",
+      "qualification": "暫定・確信度は別判定。高へ格上げしない",
+      "actual": "SSS"
+    },
+    {
+      "id": 6,
+      "description": "複雑な目的、主体的利用、複数成果、継続的改善は確認、手順の独立場面への定着が未確認",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          true,
+          null
+        ],
+        "ss": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "expected": "SS",
+      "actual": "SS"
+    },
+    {
+      "id": 7,
+      "description": "プロンプト保存と毎日利用という抽象的説明のみ",
+      "facts": {
+        "ai": true,
+        "sss": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "ss": [
+          null,
+          null,
+          null,
+          null
+        ]
+      },
+      "expected": "SS/SSS未成立・下位条件を別途確認",
+      "actual": "SS/SSS未成立・下位条件を別途確認"
+    },
+    {
+      "id": 8,
+      "description": "高度な受賞作だがAI非関与",
+      "facts": {
+        "ai": false,
+        "sss": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "ss": [
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "expected": "AI実績として不採用",
+      "actual": "AI実績として不採用"
+    },
+    {
+      "id": 9,
+      "description": "一場面の利用効果と改善のみ。複数SNSへの告知は同一事例",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          true,
+          false
+        ],
+        "ss": [
+          true,
+          true,
+          false,
+          true
+        ]
+      },
+      "expected": "SS/SSS未成立・下位条件を別途確認",
+      "outcome": {
+        "ai": true,
+        "applied": true,
+        "effects": 1,
+        "limits": true
+      },
+      "expectedD": 3,
+      "actual": "SS/SSS未成立・下位条件を別途確認",
+      "actualD": 3
+    },
+    {
+      "id": 10,
+      "description": "複数場面で効果確認、限界・改善の説明は未確認",
+      "facts": {
+        "ai": true,
+        "sss": [
+          true,
+          true,
+          null,
+          null
+        ],
+        "ss": [
+          true,
+          true,
+          true,
+          null
+        ]
+      },
+      "expected": "SS/SSS未成立・下位条件を別途確認",
+      "outcome": {
+        "ai": true,
+        "applied": true,
+        "effects": 2,
+        "limits": false
+      },
+      "expectedD": 3,
+      "actual": "SS/SSS未成立・下位条件を別途確認",
+      "actualD": 3
+    }
+  ],
+  "invariants": [
+    "unchanged 0–5/7/9–14",
+    "original 6/8 retained",
+    "3 domains × 2 evidence types",
+    "all prompt paths",
+    "94 arithmetic",
+    "80 arithmetic",
+    "synthetic REPORT/LOCK payload roundtrip"
+  ],
+  "limits": "Human-coded fact fixtures and audit-only reference checks. No live external-AI run, semantic-extraction benchmark, image generation or browser mobile test."
+}
